@@ -1,0 +1,12 @@
+>gene_alpha human_beta_globin_fragment
+ATGGTGCACCTGACTCCTGAGGAGAAGTCTGCCGTTACTGCCCTGTGG
+GGCAAGGTGAACGTGGATGAAGTTGGTGGTGAGGCCCTGGGCAG
+>gene_beta multiline_mixed_case_and_spaces
+  atg cat gga tcc
+  cag ttt nnn atg
+>gene_gamma palindrome_and_overlap
+GAATTCAAAAGAATTC
+>gene_delta ambiguous_bases_included
+CCGGNNTTAA
+>gene_epsilon reverse_only_atg
+CCGGCATTTAA

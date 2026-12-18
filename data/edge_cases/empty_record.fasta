@@ -1,0 +1,4 @@
+>empty_seq1 header with no sequence lines
+>valid_seq2 non-empty neighbor
+ATGCGT
+>empty_seq3 trailing empty record

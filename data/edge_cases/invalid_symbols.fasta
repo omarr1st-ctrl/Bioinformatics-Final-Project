@@ -1,0 +1,6 @@
+>valid_first
+ATGCAT
+>bad_symbol_record contains X and R
+ATGXRN
+>valid_last
+GGGCCC
